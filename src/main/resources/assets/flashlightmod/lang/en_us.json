@@ -1,0 +1,17 @@
+{
+  "item.flashlightmod.flashlight": "Flashlight",
+  "item.flashlightmod.battery": "Battery",
+  "itemGroup.flashlightmod.flashlight_tab": "Flashlight Mod",
+  "key.categories.flashlightmod": "Flashlight Mod",
+  "key.flashlightmod.toggle": "Toggle Flashlight",
+  "flashlightmod.flashlight.on": "Flashlight turned ON",
+  "flashlightmod.flashlight.off": "Flashlight turned OFF",
+  "flashlightmod.flashlight.no_battery": "No battery remaining!",
+  "flashlightmod.flashlight.battery": "Battery: %s%%",
+  "flashlightmod.flashlight.status.on": "Status: ON",
+  "flashlightmod.flashlight.status.off": "Status: OFF",
+  "flashlightmod.battery.charge": "Charge: %s%%",
+  "flashlightmod.battery.recharged": "Flashlight recharged!",
+  "flashlightmod.battery.already_full": "Flashlight battery is already full",
+  "flashlightmod.battery.empty": "Battery is empty"
+}

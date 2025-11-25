@@ -1,0 +1,11 @@
+{
+  "parent": "flashlightmod:item/flashlight_off_3d",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "flashlightmod:item/flashlight_on_3d"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "item.flashlightmod.flashlight": "Lampe Torche",
+  "item.flashlightmod.battery": "Pile",
+  "itemGroup.flashlightmod.flashlight_tab": "Mod Lampe Torche",
+  "key.categories.flashlightmod": "Mod Lampe Torche",
+  "key.flashlightmod.toggle": "Allumer/Éteindre la Lampe",
+  "flashlightmod.flashlight.on": "Lampe torche allumée",
+  "flashlightmod.flashlight.off": "Lampe torche éteinte",
+  "flashlightmod.flashlight.no_battery": "Plus de batterie!",
+  "flashlightmod.flashlight.battery": "Batterie: %s%%",
+  "flashlightmod.flashlight.status.on": "État: ALLUMÉE",
+  "flashlightmod.flashlight.status.off": "État: ÉTEINTE",
+  "flashlightmod.battery.charge": "Charge: %s%%",
+  "flashlightmod.battery.recharged": "Lampe torche rechargée!",
+  "flashlightmod.battery.already_full": "La batterie de la lampe est déjà pleine",
+  "flashlightmod.battery.empty": "La pile est vide"
+}
